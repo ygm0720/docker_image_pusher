@@ -53,5 +53,6 @@
 #idoop/zentao:18.3
 #logstash:7.17.13
 #jumpserver/jms_all
-sonatype/nexus3
+#sonatype/nexus3
+docker.io/library/maven:3.9-eclipse-temurin-17
 
